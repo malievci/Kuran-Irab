@@ -46,6 +46,7 @@
   async function showSurah(n, ayah, word) {
     n = Math.min(114, Math.max(1, n));
     const reader = $("#reader");
+    if (!$("#treeView").hidden) { $("#treeView").hidden = true; $("#reader").hidden = false; }
     if (state.cur !== n) {
       state.cur = n;
       $("#surah").value = n;
@@ -64,7 +65,7 @@
       for (const [v, meal, words] of d.v) {
         const t = el("div", { class: "ayah-text" });
         words.forEach((w, i) => t.append(wordSpan(w, n, v, i + 1), " "));
-        t.append(el("span", { class: "end" }, "۝" + arNum(v)));
+        t.append(el("span", { class: "end", "data-v": v, title: "Âyet ağacını aç" }, "۝" + arNum(v)));
         box.append(el("div", { class: "ayah", id: `a${v}` }, t, meal ? el("p", { class: "meal" }, el("b", null, v + "."), meal) : null));
       }
       reader.replaceChildren(box);
@@ -90,7 +91,7 @@
   const meaningText = (m) => (m && m[0] === "~" ? m.slice(1) + " (İng.)" : m || "");
 
   // ---------- Kelime paneli ----------
-  async function openWord(s, v, wi, spanEl) {
+  async function openWord(s, v, wi, spanEl, segIdx) {
     document.querySelectorAll(".w.sel").forEach((x) => x.classList.remove("sel"));
     if (spanEl) spanEl.classList.add("sel");
     $("#panel").classList.add("open");
@@ -107,8 +108,8 @@
     // İ'rab
     body.append(el("h3", null, "İ'rab"));
     const segBox = el("div", { class: "segs" });
-    for (const l of Irab.describe(w[2], prev)) {
-      segBox.append(el("div", { class: "seg " + l.cls }, el("span", { class: "ar" }, l.text),
+    for (const [j, l] of Irab.describe(w[2], prev).entries()) {
+      segBox.append(el("div", { class: "seg " + l.cls + (j === segIdx ? " on" : "") }, el("span", { class: "ar" }, l.text),
         el("div", null, el("div", { class: "role" }, l.role), el("div", { class: "det" }, l.detail))));
     }
     body.append(segBox);
@@ -355,7 +356,59 @@
     location.hash = `${s}:${v}` + (w ? `:${w}` : "");
   }
 
+  // ---------- Âyet ağacı ----------
+  // Kök: âyet; dallar: kelimeler; onların dalları: harf/ek parçaları (sağdan sola).
+  async function openTree(s, v) {
+    const d = await surahData(s);
+    const verse = d.v.find((x) => x[0] === v);
+    if (!verse) return;
+    const [, , trName] = state.surahs[s - 1];
+    const words = verse[2];
+    const kids = el("ul", { class: "t-kids" });
+    words.forEach((w, i) => {
+      const lines = Irab.describe(w[2], i ? words[i - 1][2] : null);
+      const segKids = el("ul", { class: "t-kids" });
+      if (lines.length > 1) {
+        lines.forEach((l, j) => segKids.append(el("li", null,
+          el("div", { class: "t-node seg " + l.cls, "data-s": s, "data-v": v, "data-w": i + 1, "data-seg": j },
+            el("span", { class: "t-ar" }, l.text), el("span", { class: "t-txt" }, el("span", { class: "t-lbl" }, l.role))))));
+      }
+      const main = lines.find((l) => l.root) || lines[0] || {};
+      kids.append(el("li", null,
+        el("div", { class: "t-node word " + (main.cls || ""), "data-s": s, "data-v": v, "data-w": i + 1 },
+          el("span", { class: "t-ar" }, w[0]),
+          el("span", { class: "t-txt" }, el("span", { class: "t-lbl" }, meaningText(w[1])),
+            lines.length === 1 ? el("span", { class: "t-role" }, main.role) : null)),
+        lines.length > 1 ? segKids : null));
+    });
+    const tree = el("div", { class: "tree" },
+      el("ul", { class: "t-root" }, el("li", null,
+        el("div", { class: "t-node root" }, el("span", { class: "t-ar" }, "۝" + arNum(v)),
+          el("span", { class: "t-txt" }, el("span", { class: "t-lbl" }, `${trName} ${s}:${v}`), el("span", { class: "t-role" }, `${words.length} kelime`))),
+        kids)));
+    $("#treeTitle").textContent = `${trName} ${s}:${v} — Âyet ağacı`;
+    $("#treeMeal").textContent = verse[1] || "";
+    $("#treeBody").replaceChildren(tree);
+    $("#treeView").hidden = false;
+    $("#reader").hidden = true;
+    $("#treeView").scrollTop = 0;
+    history.replaceState(null, "", `#t${s}:${v}`);
+  }
+  function closeTree() {
+    const v = $("#treeTitle").textContent.match(/:(\d+)/);
+    $("#treeView").hidden = true;
+    $("#reader").hidden = false;
+    if (v) { document.getElementById("a" + v[1])?.scrollIntoView({ block: "center" }); history.replaceState(null, "", `#${state.cur}:${v[1]}`); }
+  }
+
   async function route() {
+    const t = location.hash.match(/^#t(\d+):(\d+)(?::(\d+))?/);
+    if (t) {
+      await showSurah(+t[1], +t[2]);
+      await openTree(+t[1], +t[2]);
+      if (t[3]) $(`#treeBody .t-node.word[data-w="${t[3]}"]`)?.click();
+      return;
+    }
     const m = location.hash.match(/^#(\d+)(?::(\d+))?(?::(\d+))?/);
     const s = m ? +m[1] : 1, v = m && m[2] ? +m[2] : 0, w = m && m[3] ? +m[3] : 0;
     await showSurah(s, v, w);
@@ -386,7 +439,18 @@
     $("#theme").addEventListener("click", () => { prefs.dark = document.documentElement.classList.toggle("dark"); save(); });
     $("#aboutBtn").addEventListener("click", () => $("#about").showModal());
     $("#panelClose").addEventListener("click", () => $("#panel").classList.remove("open"));
+    $("#treeClose").addEventListener("click", closeTree);
+    $("#treeBody").addEventListener("click", (e) => {
+      const n = e.target.closest(".t-node[data-w]");
+      if (!n) return;
+      document.querySelectorAll(".t-node.on").forEach((x) => x.classList.remove("on"));
+      n.closest("li").querySelector(".t-node").classList.add("on");
+      const span = document.querySelector(`#a${n.dataset.v} .w[data-w="${n.dataset.w}"]:not(.bism)`);
+      openWord(+n.dataset.s, +n.dataset.v, +n.dataset.w, span, n.dataset.seg ? +n.dataset.seg : null);
+    });
     $("#reader").addEventListener("click", (e) => {
+      const end = e.target.closest(".end");
+      if (end) { openTree(state.cur, +end.dataset.v); return; }
       const w = e.target.closest(".w");
       if (w) openWord(+w.dataset.s, +w.dataset.v, +w.dataset.w, w);
     });

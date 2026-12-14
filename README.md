@@ -9,13 +9,14 @@ GitHub Pages'te çalışan, sunucusuz bir site. Kur'an metni Mushaf düzeninde g
 - isimlerde hal × sayı tablosu (müfred, tesniye, cemi × merfû, mansûb, mecrûr),
 - âyetteki kullanım **yeşil**, Kur'an'ın başka yerlerinde geçen sîgalar **mavi sayı** ile işaretli;
   işaretli hücreye tıklanınca o sîganın geçtiği âyetler listelenir,
-- aynı kökten türeyen diğer kelimeler ve geçiş sayıları.
+- aynı kökten türeyen diğer kelimeler ve geçiş sayıları,
+- âyet numarasına tıklanınca **âyet ağacı**: âyet kökte, kelimeler ve harf/ek parçaları sağa doğru dallanır (dar telefon ekranında alt alta girintili); düğüme tıklanınca bilgileri yan panelde açılır.
 
 ## Yayınlama (GitHub Pages)
 
 1. Bu klasörü bir GitHub deposuna gönderin.
 2. Depo ayarlarında **Settings → Pages → Build and deployment → Deploy from a branch**, dal: `main`, klasör: `/ (root)`.
-3. Site `https://<kullanıcı>.github.io/<depo>/` adresinde açılır. Bağlantılar `#2:255` (âyet) ve `#2:255:3` (kelime) biçimindedir.
+3. Site `https://<kullanıcı>.github.io/<depo>/` adresinde açılır. Bağlantılar `#2:255` (âyet), `#2:255:3` (kelime) ve `#t2:255` (âyet ağacı) biçimindedir.
 
 Yerelde denemek için `index.html` dosyasına çift tıklamak yeterlidir (veriler `<script>` ile yüklenen `.js` dosyalarıdır).
 

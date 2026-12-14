@@ -90,6 +90,8 @@ a { color: var(--accent); }
 .w.sel { background: var(--sel); }
 .w.hit { background: var(--cur-bg); outline: 2px solid var(--cur); }
 .end { font-family: "Amiri Quran", Amiri, serif; color: var(--accent); white-space: nowrap; padding: 0 4px; }
+.end { cursor: pointer; border-radius: 6px; }
+.end:hover { background: var(--hover); }
 .meal { direction: ltr; text-align: left; color: var(--muted); font-size: 14.5px; margin: 2px 0 4px; }
 .meal b { color: var(--accent); font-weight: 600; margin-right: 4px; }
 body.no-meal .meal { display: none; }
@@ -157,6 +159,76 @@ table.cases td.f.empty { color: var(--muted); font-family: Inter, sans-serif; fo
 dialog { border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); max-width: 620px; }
 dialog::backdrop { background: rgba(0, 0, 0, .35); }
 dialog li { margin-bottom: 8px; }
+
+/* Âyet ağacı */
+.tree-view { overflow: auto; padding: 18px clamp(12px, 3vw, 40px) 80px; }
+.tree-view[hidden], .reader[hidden] { display: none; }
+.tree-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tree-head h2 { font-size: 18px; margin: 0; }
+.tree-body { overflow-x: auto; padding: 10px 0 20px; }
+.tree { direction: ltr; display: inline-block; min-width: 100%; }
+.tree ul { list-style: none; margin: 0; padding: 0; }
+.tree li { display: flex; align-items: center; position: relative; padding: 4px 0; }
+.tree .t-kids { display: flex; flex-direction: column; justify-content: center; margin-inline-start: 36px; position: relative; }
+/* ebeveyn -> çocuk listesi yatay çizgisi */
+.tree .t-kids::before { content: ""; position: absolute; inset-inline-start: -36px; top: 50%; width: 18px; border-top: 1.5px solid var(--line); }
+/* çocuk -> dikey omurga ve yatay bağ */
+.tree .t-kids > li::before { content: ""; position: absolute; inset-inline-start: -18px; top: 50%; width: 18px; border-top: 1.5px solid var(--line); }
+.tree .t-kids > li::after { content: ""; position: absolute; inset-inline-start: -18px; top: 0; bottom: 0; border-inline-start: 1.5px solid var(--line); }
+.tree .t-kids > li:first-child::after { top: 50%; }
+.tree .t-kids > li:last-child::after { bottom: 50%; }
+.tree .t-kids > li:only-child::after { display: none; }
+.t-node {
+  display: flex; flex-direction: column; align-items: center; gap: 0; min-width: 84px; max-width: 220px;
+  padding: 4px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper);
+  cursor: pointer; text-align: center; flex-shrink: 0;
+}
+.t-node:hover { background: var(--hover); }
+.t-node.on { outline: 2px solid var(--accent); background: var(--sel); }
+.t-node.root { cursor: default; background: var(--sel); border-color: var(--accent); }
+.t-node.V { border-inline-start: 4px solid #c92a2a; }
+.t-node.N { border-inline-start: 4px solid #1971c2; }
+.t-node.P { border-inline-start: 4px solid #868e96; }
+.t-node .t-ar { direction: rtl; font-family: "Amiri Quran", Amiri, serif; font-size: 24px; line-height: 2.1; padding-bottom: 2px; }
+.t-node.seg .t-ar { font-size: 20px; }
+.t-node .t-lbl { direction: ltr; font-size: 12px; color: var(--ink); }
+.t-node .t-role { direction: ltr; font-size: 11px; color: var(--muted); }
+.t-node.seg .t-lbl { color: var(--muted); }
+.t-txt { display: flex; flex-direction: column; align-items: center; }
+.seg.on { outline: 2px solid var(--accent); }
+
+/* Tablet ve telefon: ağaç */
+@media (max-width: 900px) {
+  .tree-view { padding: 12px 12px 90px; }
+  .tree-head { flex-wrap: wrap; }
+  .tree-head h2 { font-size: 16px; }
+  .tree .t-kids { margin-inline-start: 24px; }
+  .tree .t-kids::before { inset-inline-start: -24px; width: 12px; }
+  .tree .t-kids > li::before { inset-inline-start: -12px; width: 12px; }
+  .tree .t-kids > li::after { inset-inline-start: -12px; }
+  .t-node { min-width: 70px; max-width: 170px; padding: 3px 8px; }
+  .t-node .t-ar { font-size: 21px; }
+  .t-node.seg .t-ar { font-size: 18px; }
+}
+/* Dar telefon: ağaç alt alta, girintili (dosya gezgini gibi) */
+@media (max-width: 640px) {
+  .tree-body { overflow-x: visible; }
+  .tree { display: block; }
+  .tree li { display: block; padding: 3px 0; }
+  .tree .t-kids { display: block; margin-inline-start: 14px; padding-inline-start: 14px; }
+  .tree .t-kids::before { display: none; }
+  .tree .t-kids > li::before { inset-inline-start: -14px; top: 22px; width: 12px; }
+  .tree .t-kids > li::after { inset-inline-start: -14px; top: 0; bottom: 0; }
+  .tree .t-kids > li:first-child::after { top: 0; }
+  .tree .t-kids > li:last-child::after { bottom: auto; height: 22px; }
+  .tree .t-kids > li:only-child::after { display: block; }
+  .t-node {
+    display: inline-flex; flex-direction: row; align-items: center; gap: 10px; text-align: start;
+    max-width: 100%; min-width: 0; padding: 2px 10px; min-height: 44px;
+  }
+  .t-node .t-ar { font-size: 22px; line-height: 1.9; }
+  .t-txt { align-items: flex-start; }
+}
 
 /* Mobil: panel alttan açılır */
 @media (max-width: 900px) {

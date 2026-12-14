@@ -35,6 +35,15 @@
     <section id="reader" class="reader" aria-live="polite">
       <div class="loading">Yükleniyor…</div>
     </section>
+    <section id="treeView" class="tree-view" hidden>
+      <div class="tree-head">
+        <h2 id="treeTitle">Âyet ağacı</h2>
+        <button id="treeClose" class="btn">← Metne dön</button>
+      </div>
+      <p id="treeMeal" class="meal"></p>
+      <p class="note">Kök âyettir; her kelime ve kelimenin harf/ek parçaları sağa doğru dallanır. Bir düğüme tıklayınca bilgileri yan panelde açılır.</p>
+      <div id="treeBody" class="tree-body"></div>
+    </section>
     <aside id="panel" class="panel">
       <button id="panelClose" class="panel-close" title="Kapat">×</button>
       <div id="panelBody" class="panel-body">
@@ -43,6 +52,7 @@
           <p>Burada kelimenin anlamı, i'rabı, kökü ve fiilse tüm sîga çekimleri, isimse hal ve sayı tablosu gösterilir.
             Âyetteki kullanım <span class="sw cur"></span> yeşil, Kur'an'ın başka yerlerinde geçen biçimler
             <span class="sw seen"></span> işaretlidir; işaretli hücreye tıklayınca geçtiği âyetler listelenir.</p>
+          <p>Âyet numarasına (۝) tıklayınca âyetin kelime ve harf ağacı açılır.</p>
         </div>
       </div>
     </aside>
