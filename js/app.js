@@ -145,7 +145,6 @@
     body.append(occBox);
     body.append(relatedLemmas(R, stem.d.LEM, showOcc));
     showOcc(`“${stem.d.LEM}” kelimesinin bu sîgada geçtiği yerler`, lemma.f[curKey] || []);
-    if (spanEl) history.replaceState(null, "", `#${s}:${v}:${wi}`);
   }
 
   function keyOf(c, d) {
@@ -343,7 +342,7 @@
         for (let i = from; i < to; i++) snip.append(i === w - 1 ? el("mark", null, words[i][0]) : words[i][0], " ");
         if (to < words.length) snip.append("…");
         // Paneli koruyarak âyete git ve kelimeyi vurgula
-        list.append(el("li", { onclick: () => { history.replaceState(null, "", `#${s}:${v}`); showSurah(s, v, w); } },
+        list.append(el("li", { onclick: () => nav(`#${s}:${v}`, { hit: w }) },
           el("div", { class: "ref" }, `${state.surahs[s - 1][2]} ${s}:${v}` + (loc === selfLoc ? " · (bu âyet)" : "")), snip));
       }
       if (shown < locs.length) box.querySelector(".occ").append(more);
@@ -352,8 +351,15 @@
     addPage();
   }
 
-  async function go(s, v, w) {
-    location.hash = `${s}:${v}` + (w ? `:${w}` : "");
+  // ---------- Gezinme ve tarayıcı geçmişi ----------
+  // Geçmiş adımları: sûre (#2) → âyet (#2:6) → ağaç (#t2:6). Geri tuşu bu sırayla geri döner.
+  // Kelime seçimi geçmişe adım eklemez.
+  function nav(hash, data, replace) {
+    if (location.hash !== hash || replace) history[replace ? "replaceState" : "pushState"](data || null, "", hash);
+    route(true);
+  }
+  function go(s, v, w) {
+    nav(`#${s}` + (v ? `:${v}` : "") + (w ? `:${w}` : ""));
   }
 
   // ---------- Âyet ağacı ----------
@@ -392,16 +398,21 @@
     $("#treeView").hidden = false;
     $("#reader").hidden = true;
     $("#treeView").scrollTop = 0;
-    history.replaceState(null, "", `#t${s}:${v}`);
+  }
+  // Metinden ağaç açılışı: önce âyet adımı, sonra ağaç adımı eklenir
+  function showTree(s, v) {
+    if (location.hash !== `#${s}:${v}`) history.pushState(null, "", `#${s}:${v}`);
+    nav(`#t${s}:${v}`, { tree: true });
   }
   function closeTree() {
-    const v = $("#treeTitle").textContent.match(/:(\d+)/);
-    $("#treeView").hidden = true;
-    $("#reader").hidden = false;
-    if (v) { document.getElementById("a" + v[1])?.scrollIntoView({ block: "center" }); history.replaceState(null, "", `#${state.cur}:${v[1]}`); }
+    const m = location.hash.match(/^#t(\d+):(\d+)/);
+    if (history.state && history.state.tree) history.back();
+    else if (m) nav(`#${m[1]}:${m[2]}`);
   }
 
-  async function route() {
+  async function route(force) {
+    if (!force && location.hash === state.lastHash) return; // popstate + hashchange birlikte gelebilir
+    state.lastHash = location.hash;
     const t = location.hash.match(/^#t(\d+):(\d+)(?::(\d+))?/);
     if (t) {
       await showSurah(+t[1], +t[2]);
@@ -411,7 +422,7 @@
     }
     const m = location.hash.match(/^#(\d+)(?::(\d+))?(?::(\d+))?/);
     const s = m ? +m[1] : 1, v = m && m[2] ? +m[2] : 0, w = m && m[3] ? +m[3] : 0;
-    await showSurah(s, v, w);
+    await showSurah(s, v, w || (history.state && history.state.hit));
     if (w) {
       const span = document.querySelector(`#a${v} .w[data-w="${w}"]:not(.bism)`);
       openWord(s, v, w, span);
@@ -447,14 +458,17 @@
       n.closest("li").querySelector(".t-node").classList.add("on");
       const span = document.querySelector(`#a${n.dataset.v} .w[data-w="${n.dataset.w}"]:not(.bism)`);
       openWord(+n.dataset.s, +n.dataset.v, +n.dataset.w, span, n.dataset.seg ? +n.dataset.seg : null);
+      history.replaceState(history.state, "", `#t${n.dataset.s}:${n.dataset.v}:${n.dataset.w}`);
+      state.lastHash = location.hash;
     });
     $("#reader").addEventListener("click", (e) => {
       const end = e.target.closest(".end");
-      if (end) { openTree(state.cur, +end.dataset.v); return; }
+      if (end) { showTree(state.cur, +end.dataset.v); return; }
       const w = e.target.closest(".w");
       if (w) openWord(+w.dataset.s, +w.dataset.v, +w.dataset.w, w);
     });
-    window.addEventListener("hashchange", route);
+    window.addEventListener("popstate", () => route());
+    window.addEventListener("hashchange", () => route());
     route();
   }
   init().catch((e) => { $("#reader").textContent = "Veri yüklenemedi: " + e.message; });
