@@ -47,8 +47,7 @@ a { color: var(--accent); }
   padding: 10px 18px; border-bottom: 1px solid var(--line); background: var(--paper);
   position: sticky; top: 0; z-index: 5;
 }
-.brand { font-size: 18px; margin: 0; font-weight: 600; white-space: nowrap; }
-.brand span { color: var(--muted); font-weight: 400; }
+.brand { font-size: 18px; margin: 0; font-weight: 600; }
 .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .ctl { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 13px; }
 .ctl select, .ctl input[type=number] {
@@ -242,5 +241,5 @@ dialog li { margin-bottom: 8px; }
   }
   .panel.open { transform: none; }
   .panel-close { display: block; position: sticky; top: 0; margin-inline-start: auto; font-size: 26px; border: 0; background: var(--paper); color: var(--muted); padding: 2px 14px; cursor: pointer; }
-  .brand span { display: none; }
+  .brand { font-size: 17px; }
 }
