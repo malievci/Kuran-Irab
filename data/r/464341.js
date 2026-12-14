@@ -1,0 +1,1 @@
+KuranData("r/464341",{"root":"نكف","l":{"اسْتَنكَفُ":{"c":"V","vf":"10","f":{"V|IMPF|ACT|3MS|SUBJ":["4:172:2"],"V|IMPF|ACT|3MS|JUS":["4:172:12"],"V|PERF|ACT|3MP|":["4:173:13"]},"t":{"V|IMPF|ACT|3MS|SUBJ":"يَسْتَنكِفَ","V|IMPF|ACT|3MS|JUS":"يَسْتَنكِفْ","V|PERF|ACT|3MP|":"ٱسْتَنكَفُوا۟"}}}});

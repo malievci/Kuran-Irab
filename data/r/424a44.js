@@ -1,0 +1,1 @@
+KuranData("r/424a44",{"root":"قيل","l":{"قائِل":{"c":"N","vf":"1","f":{"N|ACT_PCPL|MP|NOM":["7:4:10"]},"t":{"N|ACT_PCPL|MP|NOM":"قَآئِلُونَ"}},"مَقِيل":{"c":"N","vf":"1","f":{"N|PASS_PCPL|M|ACC":["25:24:7"]},"t":{"N|PASS_PCPL|M|ACC":"مَقِيلًا"}}}});

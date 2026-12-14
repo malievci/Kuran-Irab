@@ -1,0 +1,1 @@
+KuranData("r/43282a",{"root":"كبت","l":{"كُبِتَ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|3MS|SUBJ":["3:127:7"],"V|PERF|PASS|3MP|":["58:5:6"],"V|PERF|PASS|3MS|":["58:5:8"]},"t":{"V|IMPF|ACT|3MS|SUBJ":"يَكْبِتَ","V|PERF|PASS|3MP|":"كُبِتُوا۟","V|PERF|PASS|3MS|":"كُبِتَ"},"b":["a","i","m"]}}});

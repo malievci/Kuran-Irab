@@ -1,0 +1,1 @@
+KuranData("r/34312d",{"root":"شرح","l":{"شَرَحَ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|3MS|JUS":["6:125:6"],"V|PERF|ACT|3MS|":["16:106:15","39:22:2"],"V|IMPV|ACT|2MS|":["20:25:3"],"V|IMPF|ACT|1P|JUS":["94:1:2"]},"t":{"V|IMPF|ACT|3MS|JUS":"يَشْرَحْ","V|PERF|ACT|3MS|":"شَرَحَ","V|IMPV|ACT|2MS|":"ٱشْرَحْ","V|IMPF|ACT|1P|JUS":"نَشْرَحْ"},"b":["a","a",""]}}});

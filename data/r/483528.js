@@ -1,0 +1,1 @@
+KuranData("r/483528",{"root":"وصب","l":{"واصِب":{"c":"N","vf":"1","f":{"N|ACT_PCPL|M|ACC":["16:52:8"],"N|ACT_PCPL|M|NOM":["37:9:4"]},"t":{"N|ACT_PCPL|M|ACC":"وَاصِبًا","N|ACT_PCPL|M|NOM":"وَاصِبٌ"}}}});

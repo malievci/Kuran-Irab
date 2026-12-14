@@ -1,0 +1,1 @@
+KuranData("r/2e282a",{"root":"خبت","l":{"أَخْبَتُ":{"c":"V","vf":"4","f":{"V|PERF|ACT|3MP|":["11:23:6"],"V|IMPF|ACT|3FS|SUBJ":["22:54:11"]},"t":{"V|PERF|ACT|3MP|":"أَخْبَتُوٓا۟","V|IMPF|ACT|3FS|SUBJ":"تُخْبِتَ"}},"مُخْبِت":{"c":"N","vf":"4","f":{"N|ACT_PCPL|MP|ACC":["22:34:20"]},"t":{"N|ACT_PCPL|MP|ACC":"مُخْبِتِينَ"}}}});

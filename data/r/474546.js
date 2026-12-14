@@ -1,0 +1,1 @@
+KuranData("r/474546",{"root":"همن","l":{"مُهَيْمِن":{"c":"N","vf":"2","f":{"N|ACT_PCPL|M|ACC":["5:48:11"],"N|ACT_PCPL|M|NOM":["59:23:12"]},"t":{"N|ACT_PCPL|M|ACC":"مُهَيْمِنًا","N|ACT_PCPL|M|NOM":"مُهَيْمِنُ"}}}});

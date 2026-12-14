@@ -1,0 +1,1 @@
+KuranData("r/413444",{"root":"فشل","l":{"فَشِلْ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|2D|SUBJ":["3:122:6"],"V|PERF|ACT|2MP|":["3:152:10","8:43:10"],"V|IMPF|ACT|2MP|SUBJ":["8:46:6"]},"t":{"V|IMPF|ACT|2D|SUBJ":"تَفْشَلَا","V|PERF|ACT|2MP|":"فَشِلْتُمْ","V|IMPF|ACT|2MP|SUBJ":"تَفْشَلُوا۟"},"b":["i","a",""]}}});

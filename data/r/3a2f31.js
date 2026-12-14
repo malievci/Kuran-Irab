@@ -1,0 +1,1 @@
+KuranData("r/3a2f31",{"root":"غدر","l":{"يُغادِرُ":{"c":"V","vf":"3","f":{"V|IMPF|ACT|1P|JUS":["18:47:9"],"V|IMPF|ACT|3MS|IND":["18:49:14"]},"t":{"V|IMPF|ACT|1P|JUS":"نُغَادِرْ","V|IMPF|ACT|3MS|IND":"يُغَادِرُ"}}}});

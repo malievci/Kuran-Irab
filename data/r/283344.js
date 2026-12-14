@@ -1,0 +1,1 @@
+KuranData("r/283344",{"root":"بسل","l":{"أُبْسِلُ":{"c":"V","vf":"4","f":{"V|IMPF|PASS|3FS|SUBJ":["6:70:13"],"V|PERF|PASS|3MP|":["6:70:34"]},"t":{"V|IMPF|PASS|3FS|SUBJ":"تُبْسَلَ","V|PERF|PASS|3MP|":"أُبْسِلُوا۟"}}}});

@@ -1,0 +1,1 @@
+KuranData("r/28312d",{"root":"برح","l":{"أَبْرَحَ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|1S|SUBJ":["12:80:25"],"V|IMPF|ACT|1S|IND":["18:60:6"],"V|IMPF|ACT|1P|SUBJ":["20:91:3"]},"t":{"V|IMPF|ACT|1S|SUBJ":"أَبْرَحَ","V|IMPF|ACT|1S|IND":"أَبْرَحُ","V|IMPF|ACT|1P|SUBJ":"نَّبْرَحَ"},"b":["a","a","m"]}}});

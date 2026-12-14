@@ -1,0 +1,1 @@
+KuranData("r/413232",{"root":"فزز","l":{"يَسْتَفِزَّ":{"c":"V","vf":"10","f":{"V|IMPV|ACT|2MS|":["17:64:1"],"V|IMPF|ACT|3MP|IND":["17:76:3"],"V|IMPF|ACT|3MS|SUBJ":["17:103:3"]},"t":{"V|IMPV|ACT|2MS|":"ٱسْتَفْزِزْ","V|IMPF|ACT|3MP|IND":"يَسْتَفِزُّونَ","V|IMPF|ACT|3MS|SUBJ":"يَسْتَفِزَّ"}}}});

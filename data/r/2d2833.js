@@ -1,0 +1,1 @@
+KuranData("r/2d2833",{"root":"حبس","l":{"يَحْبِسُ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|2MP|IND":["5:106:28"],"V|IMPF|ACT|3MS|IND":["11:8:10"]},"t":{"V|IMPF|ACT|2MP|IND":"تَحْبِسُونَ","V|IMPF|ACT|3MS|IND":"يَحْبِسُ"},"b":["a","i","m"]}}});

@@ -1,0 +1,1 @@
+KuranData("r/2c2331",{"root":"جأر","l":{"يَجْأَرُ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|2MP|IND":["16:53:12"],"V|IMPF|ACT|3MP|IND":["23:64:8"],"V|IMPF|ACT|2MP|JUS":["23:65:2"]},"t":{"V|IMPF|ACT|2MP|IND":"تَجْـَٔرُونَ","V|IMPF|ACT|3MP|IND":"يَجْـَٔرُونَ","V|IMPF|ACT|2MP|JUS":"تَجْـَٔرُوا۟"},"b":["a","a","i"]}}});

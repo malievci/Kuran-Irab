@@ -1,0 +1,1 @@
+KuranData("r/464130",{"root":"نفذ","l":{"تَنفُذُ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|2MP|SUBJ":["55:33:7"],"V|IMPV|ACT|2MP|":["55:33:12"],"V|IMPF|ACT|2MP|IND":["55:33:14"]},"t":{"V|IMPF|ACT|2MP|SUBJ":"تَنفُذُوا۟","V|IMPV|ACT|2MP|":"ٱنفُذُوا۟","V|IMPF|ACT|2MP|IND":"تَنفُذُونَ"},"b":["a","u","m"]}}});

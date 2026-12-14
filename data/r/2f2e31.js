@@ -1,0 +1,1 @@
+KuranData("r/2f2e31",{"root":"دخر","l":{"داخِر":{"c":"N","vf":"1","f":{"N|ACT_PCPL|MP|NOM":["16:48:17","37:18:4"],"N|ACT_PCPL|MP|ACC":["27:87:18","40:60:13"]},"t":{"N|ACT_PCPL|MP|NOM":"دَٰخِرُونَ","N|ACT_PCPL|MP|ACC":"دَٰخِرِينَ"}}}});

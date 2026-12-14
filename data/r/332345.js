@@ -1,0 +1,1 @@
+KuranData("r/332345",{"root":"سأم","l":{"يَسْأَمُ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|2MP|JUS":["2:282:79"],"V|IMPF|ACT|3MP|IND":["41:38:12"],"V|IMPF|ACT|3MS|IND":["41:49:2"]},"t":{"V|IMPF|ACT|2MP|JUS":"تَسْـَٔمُوٓا۟","V|IMPF|ACT|3MP|IND":"يَسْـَٔمُونَ","V|IMPF|ACT|3MS|IND":"يَسْـَٔمُ"},"b":["a","a","i"]}}});

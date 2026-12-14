@@ -1,0 +1,1 @@
+KuranData("r/2e484a",{"root":"خوي","l":{"خاوِيَة":{"c":"N","vf":"1","f":{"N|ACT_PCPL|F|NOM":["2:259:7","18:42:11","22:45:8"],"N|ACT_PCPL|F|ACC":["27:52:3"],"N|ACT_PCPL|F|GEN":["69:7:15"]},"t":{"N|ACT_PCPL|F|NOM":"خَاوِيَةٌ","N|ACT_PCPL|F|ACC":"خَاوِيَةًۢ","N|ACT_PCPL|F|GEN":"خَاوِيَةٍ"}}}});

@@ -1,0 +1,1 @@
+KuranData("r/452d42",{"root":"محق","l":{"يَمْحَقُ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|3MS|IND":["2:276:1"],"V|IMPF|ACT|3MS|SUBJ":["3:141:5"]},"t":{"V|IMPF|ACT|3MS|IND":"يَمْحَقُ","V|IMPF|ACT|3MS|SUBJ":"يَمْحَقَ"},"b":["a","a","m"]}}});

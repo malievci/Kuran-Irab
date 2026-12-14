@@ -1,0 +1,1 @@
+KuranData("r/2e452f",{"root":"خمد","l":{"خامِد":{"c":"N","vf":"1","f":{"N|ACT_PCPL|MP|ACC":["21:15:8"],"N|ACT_PCPL|MP|NOM":["36:29:8"]},"t":{"N|ACT_PCPL|MP|ACC":"خَٰمِدِينَ","N|ACT_PCPL|MP|NOM":"خَٰمِدُونَ"}}}});

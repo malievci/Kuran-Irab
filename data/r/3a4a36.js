@@ -1,0 +1,1 @@
+KuranData("r/3a4a36",{"root":"غيض","l":{"غِيضَ":{"c":"V","vf":"1","f":{"V|PERF|PASS|3MS|":["11:44:7"],"V|IMPF|ACT|3FS|IND":["13:8:8"]},"t":{"V|PERF|PASS|3MS|":"غِيضَ","V|IMPF|ACT|3FS|IND":"تَغِيضُ"},"b":["i","i",""]}}});

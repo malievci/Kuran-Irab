@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kur'an-ı Kerîm — Kelime Kelime İ'rab ve Sarf</title>
+  <meta name="description" content="Kur'an-ı Kerîm metni; kelimeye tıklayınca i'rab, anlam, fiil ve isim çekim tabloları ve Kur'an'daki diğer geçişler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand">Kur'an-ı Kerîm <span>İ'rab ve Sarf</span></h1>
+    <div class="controls">
+      <label class="ctl">Sûre
+        <select id="surah"></select>
+      </label>
+      <label class="ctl">Âyet
+        <input id="ayah" type="number" min="1" value="1">
+      </label>
+      <button id="prev" class="btn" title="Önceki sûre">‹</button>
+      <button id="next" class="btn" title="Sonraki sûre">›</button>
+      <label class="ctl check"><input id="showMeal" type="checkbox" checked> Meal</label>
+      <label class="ctl">Yazı
+        <input id="fontSize" type="range" min="22" max="48" value="32">
+      </label>
+      <button id="theme" class="btn" title="Açık / koyu tema">◐</button>
+      <button id="aboutBtn" class="btn" title="Kaynaklar">Kaynaklar</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section id="reader" class="reader" aria-live="polite">
+      <div class="loading">Yükleniyor…</div>
+    </section>
+    <aside id="panel" class="panel">
+      <button id="panelClose" class="panel-close" title="Kapat">×</button>
+      <div id="panelBody" class="panel-body">
+        <div class="hint">
+          <p>Bir kelimeye tıklayın.</p>
+          <p>Burada kelimenin anlamı, i'rabı, kökü ve fiilse tüm sîga çekimleri, isimse hal ve sayı tablosu gösterilir.
+            Âyetteki kullanım <span class="sw cur"></span> yeşil, Kur'an'ın başka yerlerinde geçen biçimler
+            <span class="sw seen"></span> işaretlidir; işaretli hücreye tıklayınca geçtiği âyetler listelenir.</p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <dialog id="about">
+    <h2>Kaynaklar</h2>
+    <ul>
+      <li><b>Kur'an metni:</b> <a href="https://tanzil.net" target="_blank" rel="noopener">Tanzil Project</a> — Uthmani metni (sürüm 1.1), Creative Commons Attribution 3.0. Metin değiştirilmeden kullanılmıştır.</li>
+      <li><b>Morfoloji ve i'rab etiketleri:</b> <a href="https://corpus.quran.com" target="_blank" rel="noopener">The Quranic Arabic Corpus</a> (Kais Dukes), GNU GPL.</li>
+      <li><b>Âyet meali:</b> Diyanet İşleri Başkanlığı meali. <b>Kelime meali:</b> quran.com Türkçe kelime meali.</li>
+      <li><b>Çekim tabloları:</b> kök ve bâb bilgisinden kural ile üretilir; Kur'an'daki biçimlerle %96 uyumludur. Kur'an'a özgü okuyuş ve yazım farkları olabilir.</li>
+      <li><b>İ'rab:</b> Kelime içi görevler (fâil, mef'ûl, mecrûr zamir) ve hal kesindir; "muhtemel" işaretli cümle görevleri yaklaşık tahmindir.</li>
+    </ul>
+    <form method="dialog"><button class="btn">Kapat</button></form>
+  </dialog>
+
+  <script src="js/sarf.js"></script>
+  <script src="js/irab.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

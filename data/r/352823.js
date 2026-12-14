@@ -1,0 +1,1 @@
+KuranData("r/352823",{"root":"صبأ","l":{"صابِئ":{"c":"N","vf":"1","f":{"N|ACT_PCPL|MP|ACC":["2:62:7","22:17:6"],"N|ACT_PCPL|MP|NOM":["5:69:6"]},"t":{"N|ACT_PCPL|MP|ACC":"صَّٰبِـِٔينَ","N|ACT_PCPL|MP|NOM":"صَّٰبِـُٔونَ"}}}});

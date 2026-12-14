@@ -1,0 +1,1 @@
+KuranData("r/2e3142",{"root":"خرق","l":{"خَرَقَ":{"c":"V","vf":"1","f":{"V|PERF|ACT|3MP|":["6:100:6"],"V|IMPF|ACT|2MS|SUBJ":["17:37:8"],"V|PERF|ACT|3MS|":["18:71:7"],"V|PERF|ACT|2MS|":["18:71:9"]},"t":{"V|PERF|ACT|3MP|":"خَرَقُوا۟","V|IMPF|ACT|2MS|SUBJ":"تَخْرِقَ","V|PERF|ACT|3MS|":"خَرَقَ","V|PERF|ACT|2MS|":"خَرَقْتَ"},"b":["a","i",""]}}});

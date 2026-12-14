@@ -1,0 +1,1 @@
+KuranData("r/2b4241",{"root":"ثقف","l":{"ثُقِفُ":{"c":"V","vf":"1","f":{"V|PERF|ACT|2MP|":["2:191:3","4:91:26"],"V|PERF|PASS|3MP|":["3:112:6","33:61:3"],"V|IMPF|ACT|2MS|IND":["8:57:2"],"V|IMPF|ACT|3MP|JUS":["60:2:2"]},"t":{"V|PERF|ACT|2MP|":"ثَقِفْتُمُو","V|PERF|PASS|3MP|":"ثُقِفُوٓا۟","V|IMPF|ACT|2MS|IND":"تَثْقَفَ","V|IMPF|ACT|3MP|JUS":"يَثْقَفُو"},"b":["i","a","m"]}}});

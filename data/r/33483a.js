@@ -1,0 +1,1 @@
+KuranData("r/33483a",{"root":"سوغ","l":{"يُسِيغُ":{"c":"V","vf":"4","f":{"V|IMPF|ACT|3MS|IND":["14:17:4"]},"t":{"V|IMPF|ACT|3MS|IND":"يُسِيغُ"}},"سائِغ":{"c":"N","vf":"1","f":{"N|ACT_PCPL|M|ACC":["16:66:16"],"N|ACT_PCPL|M|NOM":["35:12:7"]},"t":{"N|ACT_PCPL|M|ACC":"سَآئِغًا","N|ACT_PCPL|M|NOM":"سَآئِغٌ"}}}});

@@ -1,0 +1,1 @@
+KuranData("r/353a48",{"root":"صغو","l":{"صَغَتْ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|3FS|SUBJ":["6:113:1"],"V|PERF|ACT|3FS|":["66:4:6"]},"t":{"V|IMPF|ACT|3FS|SUBJ":"تَصْغَىٰٓ","V|PERF|ACT|3FS|":"صَغَتْ"},"b":["a","a",""]}}});

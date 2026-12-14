@@ -1,0 +1,1 @@
+KuranData("r/473245",{"root":"هزم","l":{"هَزَمُ":{"c":"V","vf":"1","f":{"V|PERF|ACT|3MP|":["2:251:1"],"V|IMPF|PASS|3MS|IND":["54:45:1"]},"t":{"V|PERF|ACT|3MP|":"هَزَمُو","V|IMPF|PASS|3MS|IND":"يُهْزَمُ"},"b":["a","u","i"]},"مَهْزُوم":{"c":"N","vf":"1","f":{"N|PASS_PCPL|M|NOM":["38:11:4"]},"t":{"N|PASS_PCPL|M|NOM":"مَهْزُومٌ"}}}});

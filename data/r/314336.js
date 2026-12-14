@@ -1,0 +1,1 @@
+KuranData("r/314336",{"root":"ركض","l":{"يَرْكُضُ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|3MP|IND":["21:12:7"],"V|IMPF|ACT|2MP|JUS":["21:13:2"],"V|IMPV|ACT|2MS|":["38:42:1"]},"t":{"V|IMPF|ACT|3MP|IND":"يَرْكُضُونَ","V|IMPF|ACT|2MP|JUS":"تَرْكُضُوا۟","V|IMPV|ACT|2MS|":"ٱرْكُضْ"},"b":["a","u","m"]}}});

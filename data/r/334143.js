@@ -1,0 +1,1 @@
+KuranData("r/334143",{"root":"سفك","l":{"يَسْفِكُ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|3MS|IND":["2:30:16"],"V|IMPF|ACT|2MP|IND":["2:84:5"]},"t":{"V|IMPF|ACT|3MS|IND":"يَسْفِكُ","V|IMPF|ACT|2MP|IND":"تَسْفِكُونَ"},"b":["a","i","m"]}}});

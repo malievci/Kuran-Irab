@@ -1,0 +1,1 @@
+KuranData("r/3a3636",{"root":"غضض","l":{"يَغُضُّ":{"c":"V","vf":"1","f":{"V|IMPF|ACT|3MP|JUS":["24:30:3"],"V|IMPF|ACT|3FP|JUS":["24:31:3"],"V|IMPV|ACT|2MS|":["31:19:4"],"V|IMPF|ACT|3MP|IND":["49:3:3"]},"t":{"V|IMPF|ACT|3MP|JUS":"يَغُضُّوا۟","V|IMPF|ACT|3FP|JUS":"يَغْضُضْنَ","V|IMPV|ACT|2MS|":"ٱغْضُضْ","V|IMPF|ACT|3MP|IND":"يَغُضُّونَ"},"b":["a","u","m"]}}});

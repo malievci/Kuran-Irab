@@ -1,0 +1,1 @@
+KuranData("r/393231",{"root":"عزر","l":{"عَزَّرُ":{"c":"V","vf":"2","f":{"V|PERF|ACT|2MP|":["5:12:23"],"V|PERF|ACT|3MP|":["7:157:34"],"V|IMPF|ACT|2MP|SUBJ":["48:9:4"]},"t":{"V|PERF|ACT|2MP|":"عَزَّرْتُمُو","V|PERF|ACT|3MP|":"عَزَّرُو","V|IMPF|ACT|2MP|SUBJ":"تُعَزِّرُو"}}}});

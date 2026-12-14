@@ -1,0 +1,1 @@
+KuranData("r/2b2e46",{"root":"ثخن","l":{"أَثْخَن":{"c":"V","vf":"4","f":{"V|IMPF|ACT|3MS|SUBJ":["8:67:9"],"V|PERF|ACT|2MP|":["47:4:9"]},"t":{"V|IMPF|ACT|3MS|SUBJ":"يُثْخِنَ","V|PERF|ACT|2MP|":"أَثْخَنتُمُو"}}}});

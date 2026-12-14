@@ -1,0 +1,1 @@
+KuranData("r/394a4a",{"root":"عيي","l":{"عَيِي":{"c":"V","vf":"1","f":{"V|IMPF|ACT|3MS|JUS":["46:33:10"],"V|PERF|ACT|1P|":["50:15:1"]},"t":{"V|IMPF|ACT|3MS|JUS":"يَعْىَ","V|PERF|ACT|1P|":"عَيِينَا"},"b":["i","a","i"]}}});
